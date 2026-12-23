@@ -1,0 +1,462 @@
+{
+  "data": {
+    "source": "synthetic (n=4000, seed=42, noise=1.0)",
+    "train": 3200,
+    "test": 800
+  },
+  "targets": {
+    "categoria": {
+      "best_model": "linear_svc",
+      "classes": [
+        "acesso",
+        "email",
+        "financeiro",
+        "hardware",
+        "impressora",
+        "rede",
+        "software"
+      ],
+      "test_metrics": {
+        "accuracy": 0.96875,
+        "f1_macro": 0.9685100958335964,
+        "f1_weighted": 0.9687136972628607,
+        "log_loss": 0.22423103432915029,
+        "brier": 0.06887177451576655,
+        "ece": 0.04017944576529255
+      },
+      "per_class": {
+        "acesso": {
+          "precision": 0.9658119658119658,
+          "recall": 0.9741379310344828,
+          "f1-score": 0.9699570815450643,
+          "support": 116.0
+        },
+        "email": {
+          "precision": 0.981651376146789,
+          "recall": 0.9553571428571429,
+          "f1-score": 0.9683257918552036,
+          "support": 112.0
+        },
+        "financeiro": {
+          "precision": 0.9537037037037037,
+          "recall": 0.9363636363636364,
+          "f1-score": 0.944954128440367,
+          "support": 110.0
+        },
+        "hardware": {
+          "precision": 0.9826086956521739,
+          "recall": 0.9826086956521739,
+          "f1-score": 0.9826086956521739,
+          "support": 115.0
+        },
+        "impressora": {
+          "precision": 0.959349593495935,
+          "recall": 0.9915966386554622,
+          "f1-score": 0.9752066115702479,
+          "support": 119.0
+        },
+        "rede": {
+          "precision": 0.956140350877193,
+          "recall": 0.9646017699115044,
+          "f1-score": 0.960352422907489,
+          "support": 113.0
+        },
+        "software": {
+          "precision": 0.9824561403508771,
+          "recall": 0.9739130434782609,
+          "f1-score": 0.9781659388646288,
+          "support": 115.0
+        }
+      },
+      "error_analysis": {
+        "error_rate": 0.03125,
+        "mean_conf_correct": 0.9301648356361838,
+        "mean_conf_errors": 0.9154432529446648,
+        "share_low_confidence": 0.00125,
+        "accuracy_low_confidence": 0.0
+      },
+      "top_confusions": [
+        {
+          "true": "financeiro",
+          "pred": "rede",
+          "count": 3
+        },
+        {
+          "true": "financeiro",
+          "pred": "email",
+          "count": 2
+        },
+        {
+          "true": "financeiro",
+          "pred": "impressora",
+          "count": 2
+        },
+        {
+          "true": "rede",
+          "pred": "financeiro",
+          "count": 2
+        },
+        {
+          "true": "hardware",
+          "pred": "acesso",
+          "count": 2
+        },
+        {
+          "true": "acesso",
+          "pred": "financeiro",
+          "count": 1
+        },
+        {
+          "true": "acesso",
+          "pred": "impressora",
+          "count": 1
+        },
+        {
+          "true": "acesso",
+          "pred": "software",
+          "count": 1
+        },
+        {
+          "true": "email",
+          "pred": "hardware",
+          "count": 1
+        },
+        {
+          "true": "email",
+          "pred": "impressora",
+          "count": 1
+        }
+      ],
+      "top_features": {
+        "acesso": [
+          "acesso",
+          "senha",
+          "mas impressao",
+          "consigo entrar",
+          "sso ",
+          "tarde travado",
+          "funciona valeu",
+          "entrar",
+          "ces",
+          " aces"
+        ],
+        "email": [
+          "outlook",
+          "sistema fechamento",
+          "pra mim",
+          "mim",
+          "email",
+          " ema",
+          "caixa",
+          "sumiram antes",
+          "ail",
+          "ti minhas"
+        ],
+        "financeiro": [
+          "nota",
+          "no sistema",
+          "dia problema",
+          "sistema consigo",
+          "fiscal",
+          "lancar",
+          "foi",
+          "nota fiscal",
+          "ti problema",
+          "prezados valor"
+        ],
+        "hardware": [
+          "ti equipamento",
+          "dia meu",
+          "pessoal equipamento",
+          "funcionar",
+          "de funcionar",
+          "quebrou",
+          "funciona nas",
+          "notebook nao",
+          "monitor",
+          "oi meu"
+        ],
+        "impressora": [
+          "impressora",
+          " im",
+          "impr",
+          " impr",
+          "imp",
+          " imp",
+          "mpr",
+          "prezados nada",
+          "pessoal nao",
+          "impre"
+        ],
+        "rede": [
+          "rede",
+          "prezados esta",
+          "internet",
+          "pessoal nada",
+          "nada carrega",
+          "mesa",
+          "mesa nao",
+          "dia nada",
+          "vpn",
+          "no notebook"
+        ],
+        "software": [
+          "navegador nao",
+          "navegador",
+          "no meu",
+          "ti programa",
+          " o ",
+          "ti sistema",
+          "solidworks",
+          "conexao aguardo",
+          "ro ",
+          "salvar"
+        ]
+      }
+    },
+    "prioridade": {
+      "best_model": "linear_svc",
+      "classes": [
+        "alta",
+        "baixa",
+        "critica",
+        "media"
+      ],
+      "test_metrics": {
+        "accuracy": 0.78125,
+        "f1_macro": 0.7716912538107666,
+        "f1_weighted": 0.7806626454886281,
+        "log_loss": 0.6535327618621377,
+        "brier": 0.31356511576143115,
+        "ece": 0.07032011189397967
+      },
+      "per_class": {
+        "alta": {
+          "precision": 0.7447698744769874,
+          "recall": 0.7946428571428571,
+          "f1-score": 0.7688984881209503,
+          "support": 224.0
+        },
+        "baixa": {
+          "precision": 0.847682119205298,
+          "recall": 0.7272727272727273,
+          "f1-score": 0.7828746177370031,
+          "support": 176.0
+        },
+        "critica": {
+          "precision": 0.7777777777777778,
+          "recall": 0.6862745098039216,
+          "f1-score": 0.7291666666666666,
+          "support": 102.0
+        },
+        "media": {
+          "precision": 0.778125,
+          "recall": 0.8355704697986577,
+          "f1-score": 0.8058252427184466,
+          "support": 298.0
+        }
+      },
+      "error_analysis": {
+        "error_rate": 0.21875,
+        "mean_conf_correct": 0.8130631695782244,
+        "mean_conf_errors": 0.5692639503038797,
+        "share_low_confidence": 0.175,
+        "accuracy_low_confidence": 0.38571428571428573
+      },
+      "top_confusions": [
+        {
+          "true": "media",
+          "pred": "alta",
+          "count": 29
+        },
+        {
+          "true": "alta",
+          "pred": "media",
+          "count": 28
+        },
+        {
+          "true": "baixa",
+          "pred": "media",
+          "count": 26
+        },
+        {
+          "true": "baixa",
+          "pred": "alta",
+          "count": 19
+        },
+        {
+          "true": "critica",
+          "pred": "media",
+          "count": 17
+        },
+        {
+          "true": "critica",
+          "pred": "alta",
+          "count": 13
+        },
+        {
+          "true": "alta",
+          "pred": "baixa",
+          "count": 12
+        },
+        {
+          "true": "media",
+          "pred": "critica",
+          "count": 11
+        },
+        {
+          "true": "media",
+          "pred": "baixa",
+          "count": 9
+        },
+        {
+          "true": "alta",
+          "pred": "critica",
+          "count": 6
+        }
+      ],
+      "top_features": {
+        "alta": [
+          "urgente",
+          "hoje",
+          "trabalhar",
+          "meu trabalho",
+          "meu",
+          "morreu antes",
+          "funciona obrigado",
+          "dia minha",
+          "ti programa",
+          "nao consigo"
+        ],
+        "baixa": [
+          "nao urgente",
+          " e ",
+          "nova obrigada",
+          "sem pressa",
+          "tarde emails",
+          "pressa",
+          "funcionar obrigada",
+          "hora atenciosamente",
+          "oi problema",
+          "usuario valeu"
+        ],
+        "critica": [
+          "computador sem",
+          "prezados caixa",
+          "estoque valeu",
+          "login consigo",
+          "ti calendario",
+          "acesso acontece",
+          "oi dockstation",
+          "oi mouse",
+          "sumiram nao",
+          "funcionar se"
+        ],
+        "media": [
+          "por",
+          "se",
+          "email atenciosamente",
+          "atrapalhando",
+          "pagamento obrigado",
+          "abrir erp",
+          "pressa obrigada",
+          "dia obrigado",
+          "pdf atenciosamente",
+          "extrato obrigada"
+        ]
+      }
+    }
+  },
+  "cv_comparison": [
+    {
+      "target": "categoria",
+      "model": "linear_svc",
+      "accuracy_mean": 0.9684,
+      "accuracy_std": 0.0027,
+      "f1_macro_mean": 0.9684,
+      "f1_macro_std": 0.0027,
+      "seconds": 2.2693
+    },
+    {
+      "target": "categoria",
+      "model": "logreg",
+      "accuracy_mean": 0.9609,
+      "accuracy_std": 0.0058,
+      "f1_macro_mean": 0.9608,
+      "f1_macro_std": 0.0059,
+      "seconds": 4.9342
+    },
+    {
+      "target": "categoria",
+      "model": "complement_nb",
+      "accuracy_mean": 0.96,
+      "accuracy_std": 0.0041,
+      "f1_macro_mean": 0.9598,
+      "f1_macro_std": 0.0042,
+      "seconds": 1.6112
+    },
+    {
+      "target": "categoria",
+      "model": "sgd",
+      "accuracy_mean": 0.9547,
+      "accuracy_std": 0.0043,
+      "f1_macro_mean": 0.9546,
+      "f1_macro_std": 0.0044,
+      "seconds": 2.3569
+    },
+    {
+      "target": "categoria",
+      "model": "baseline",
+      "accuracy_mean": 0.15,
+      "accuracy_std": 0.0,
+      "f1_macro_mean": 0.0373,
+      "f1_macro_std": 0.0,
+      "seconds": 1.6094
+    },
+    {
+      "target": "prioridade",
+      "model": "linear_svc",
+      "accuracy_mean": 0.7909,
+      "accuracy_std": 0.0132,
+      "f1_macro_mean": 0.7809,
+      "f1_macro_std": 0.0154,
+      "seconds": 4.9286
+    },
+    {
+      "target": "prioridade",
+      "model": "logreg",
+      "accuracy_mean": 0.7834,
+      "accuracy_std": 0.0139,
+      "f1_macro_mean": 0.7719,
+      "f1_macro_std": 0.0159,
+      "seconds": 5.132
+    },
+    {
+      "target": "prioridade",
+      "model": "sgd",
+      "accuracy_mean": 0.7756,
+      "accuracy_std": 0.0149,
+      "f1_macro_mean": 0.7643,
+      "f1_macro_std": 0.0178,
+      "seconds": 3.7788
+    },
+    {
+      "target": "prioridade",
+      "model": "complement_nb",
+      "accuracy_mean": 0.7669,
+      "accuracy_std": 0.0113,
+      "f1_macro_mean": 0.7567,
+      "f1_macro_std": 0.0129,
+      "seconds": 1.4426
+    },
+    {
+      "target": "prioridade",
+      "model": "baseline",
+      "accuracy_mean": 0.3734,
+      "accuracy_std": 0.0,
+      "f1_macro_mean": 0.1359,
+      "f1_macro_std": 0.0,
+      "seconds": 1.5355
+    }
+  ]
+}

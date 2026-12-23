@@ -1,0 +1,16 @@
+texto,true,pred,confidence
+"oi, a impressora está imprimindo tudo borrado...",financeiro,impressora,0.9877440416992507
+"oi, meu login nao funciona desde a troca de senha, urgente",email,acesso,0.9702426875283081
+o monitor está piscando e com listras aguardo retorno...,rede,hardware,0.9697084930533233
+"Boa tarde! o computador faz um barulho estranho e está muito lento, consigo contornar por enquanto!!",email,hardware,0.9691527061696567
+"Ola equipe de ti, o wifi cai toda hora na sala de reunioes, quando puder aguardo retorno ?",financeiro,rede,0.9673421287585693
+Boa tarde! a rede wifi de viitantes nao esta funcionando,financeiro,rede,0.9670568113698673
+"olá equipe de TI, erro ao atualizar o SolidWorks valeu...",acesso,software,0.9663754794833643
+Bom dia pessoal acabbou o toner da impressora aguardo retorno,acesso,impressora,0.9659277861626532
+"Prezados, o pagamento ao fornecedor esta atrasado, n e urgente obrigada!",email,financeiro,0.9656441538291679
+"o ponto de rede da sala de reuniao esta sem sinal, se possivel ainda esta semana obrigado",financeiro,rede,0.9652064939673766
+"Bom dia pessoal a rede wifi de visitantes nao esta funcionando, a producao esta parada!!",email,rede,0.9647262062321011
+"boa tarde! o adiantamento de viagem nao foi aprovado, se possivel ainda esta semana",rede,financeiro,0.9638144059164316
+"bom dia, o boleto do fornecedor veio com valor errado, acontece algumas vezes por dia valeu",software,financeiro,0.959757034896475
+"prezados, o email volta com erro de entrega para clientes externos, meu gestor está cobrando",financeiro,email,0.9568994631640126
+o pagamento ao fornecedor etá atrasado valeu!!,acesso,financeiro,0.956872248857799

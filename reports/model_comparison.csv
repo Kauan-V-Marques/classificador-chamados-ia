@@ -1,0 +1,11 @@
+target,model,accuracy_mean,accuracy_std,f1_macro_mean,f1_macro_std,seconds
+categoria,linear_svc,0.9684,0.0027,0.9684,0.0027,2.2693
+categoria,logreg,0.9609,0.0058,0.9608,0.0059,4.9342
+categoria,complement_nb,0.96,0.0041,0.9598,0.0042,1.6112
+categoria,sgd,0.9547,0.0043,0.9546,0.0044,2.3569
+categoria,baseline,0.15,0.0,0.0373,0.0,1.6094
+prioridade,linear_svc,0.7909,0.0132,0.7809,0.0154,4.9286
+prioridade,logreg,0.7834,0.0139,0.7719,0.0159,5.132
+prioridade,sgd,0.7756,0.0149,0.7643,0.0178,3.7788
+prioridade,complement_nb,0.7669,0.0113,0.7567,0.0129,1.4426
+prioridade,baseline,0.3734,0.0,0.1359,0.0,1.5355
