@@ -1,0 +1,301 @@
+id,texto,categoria,prioridade
+CH-00001,"Prezados, perdi o acesso ao sap depois que mudi de setor obg",acesso,media
+CH-00002,"Olá equipe de ti, a licença do office expirou",software,media
+CH-00003,"o computador faz um barulho estranho e está muito lento, está atrapalhando o trabalho valeu",hardware,media
+CH-00004,"bom dia pessoal preciso de segunda via da nota fscal, consigo contornar por enquanto obrigado!!",financeiro,media
+CH-00005,bom dia pessoal a impressora aparece offline obrigado,impressora,baixa
+CH-00006,equipamento com defeito obg.,hardware,alta
+CH-00007,"Bom dia, preciso redefinir a senha do computador, apenas uma sugestão de mehloria valeu",acesso,baixa
+CH-00008,"a licença do SoildWorks expirou, consigo contornar por enquanto valeu",software,media
+CH-00009,"olá equipe de TI, a multifuncional não digitaliza em pdf, pode ser na próxima semana valeu",impressora,baixa
+CH-00010,"Prezados, o excel fecha sozinhho ao abrir planilhas gandes, acontece alumas vezes por dia aguardo retorno",software,media
+CH-00011,"boa tarde! o ponto de rede da sala de reunião está sem sinal, consigo conntornar por enquanto obriagdo",rede,media
+CH-00012,"BOA TARDE! PRECISO REDEFINIR A SENHA DO COMPUTADOR, PODE SER NA PRÓXIMA SEMANA OBRIGADO",acesso,baixa
+CH-00013,"Bom dia, a impressora do qualidade não imprime, se possível ainda esta semana obrigada!...",impressora,media
+CH-00014,"bom dia, perda de pacotes e quedas na conexão desde a última atualização, está impedindo meu traballho valeu",rede,alta
+CH-00015,"oi, meu computador morreu, consigo contornar por enquanto",hardware,media
+CH-00016,"a macro da planilha parou de funcionar, se possível ainda esta semanna",software,media
+CH-00017,"Oi, a tela do notebook quebrou, prazo vence hj att",hardware,alta
+CH-00018,"bom dia, a impressora está imprimindo td brorado, e tb problema com pagammento, consigo contornar por enquanto obrigado",impressora,media
+CH-00019,"Bom dia pessoal a macro da planilha parou de funcionar, acontece algumas vezes por dia",software,media
+CH-00020,"boa trade! o headset nao e reconhecido pelo computador, preicso resolver hj att",hardware,alta
+CH-00021,"Boa tarde! o autenticador de dis fatores não está mandando o cóidgo, não consigo trabalhar att",acesso,media
+CH-00022,"prezados, acabou o toner da impressora, nao e urgente ?",impressora,baixa
+CH-00023,a mcaro da planilha parou de funcionar obrigada! ?,software,baixa
+CH-00024,"O pagamento ao fornecedor está atrasado, sem pressa valeu...",financeiro,baixa
+CH-00025,"boa tarde! preciso de uma verrsao mais nova do Office, e tambem valor errado no sistema, acontece algumas vezes por dia aguardo retorno!!",software,media
+CH-00026,"prezados, o headset nao e reconhecido pelo computador desde ja agradeco ?",hardware,critica
+CH-00027,"olá equipe de TI, dúvida sobre o centro de custo para lançar a compra, está atrapalhando o trabalho",financeiro,media
+CH-00028,"bom dia pessoal a impressora do financeiro não imprime, acontece algumas vezes por dia obrigado ?",impressora,media
+CH-00029,"a assinatura de email sumiu, n é urgente desde já agradeço",email,baixa
+CH-00030,"Prezados, n sincroniza o email no celular, consigo contornar por enquanto aguardo retorno",email,media
+CH-00031,"Olá equipe de ti, nada carrega, meu getsor está cobrrando obg",rede,alta
+CH-00032,"Sem conexão com a rede no segundo andar, sem pressa vaaleu",rede,baixa
+CH-00033,"prezaos, o cabo de rede da minha mesa não funciona, além disso travado na tela de login, consigo contornar por enquanto",rede,media
+CH-00034,bom dia pessoal a internet está muito lenta na sala de reuniões,rede,alta
+CH-00035,"Boa tarde! o mouse sem fio não respond, é só uma dúvida",hardware,baixa
+CH-00036,"prezaods, preciso de uma versao mais nova do antivirus, esta atrapalhando o trabalho desde ja agradco",software,media
+CH-00037,boa tarde! documentos ficam parados na fila de impressão,impressora,baixa
+CH-00038,Problema com pagamento valeu.,financeiro,media
+CH-00039,"ola equipe de TI, nao consigo adicionar a impressora de rede no meu computador, prazo venec hooje obrgado",impressora,alta
+CH-00040,"preciso cnacelar uma noat fiscal emitida errada, quando puder att",financeiro,baixa
+CH-00041,"Bom dia, n chega nada pra mim, a produção está parada desde já agradeço",email,critica
+CH-00042,"BOM DIA PESSOAL MINHAS MENSAGENS SUMIRAM, ESTÁ IMPEDINDO MEU TRABALHO OBRIGADA!...",email,alta
+CH-00043,"Bom dia pessoal equipamento com defeito, e também sem acesso!!",hardware,alta
+CH-00044,"BOA TARDE! ESQUECI MINHA SENHA DO SAP, É SÓ UMA DÚVIDA AGUARDO RETORNO",acesso,baixa
+CH-00045,"preciso de acesso a pasta financeiro na rede, prazo vence hj obrigado",acesso,alta
+CH-00046,"Oi, preciso de uma versão mais nova do adobe reader, está atrapalhando o trabalho aguardo retorno...",software,media
+CH-00047,"oi, a bateria do notebook n carrega, mas o programa n abre, o seotr inteiro está parado valeu",hardware,alta
+CH-00048,"bom dia pessoal emails estão indo para a pasta de spam, mas valor errado no sistema, se possível ainda esta semana",email,media
+CH-00049,"Prezados, preciso de acesso a pasta engenharia na rede, esta impedidno meu trabalho desde ja agradeco",acesso,alta
+CH-00050,"oi, solicito liberação de acesso ao portal do RH para o novo colaboraor, estamos perdendo vendas.",acesso,media
+CH-00051,meu notebook nao liga att,hardware,baixa
+CH-00052,"bom dia, o wifi cai toda hora na filial, mas equipamento com defeito, sistema fora do ar para toda a empresa...",rede,critica
+CH-00053,"oi, n consigo conectar na vpn de casa, estamos perdendo venas valeu",rede,critica
+CH-00054,"Boa tarde! conta desativada, preciso reativar meu usuário, está atrapalhando o trabalho aguardo retorno",acesso,media
+CH-00055,bom dia pessoal está td sem conexão obg,rede,critica
+CH-00056,"ola equipe de TI, preciso redefinir a senha do computador, se possivel ainda esta semana aguardo retorno",acesso,media
+CH-00057,"bom dia, preciso instalar o AutoCAD no meu computador, além disso meu pc morreu, se possível ainda esta semana desde já agradeço",software,media
+CH-00058,"solicito estorno de uma cobrança duplicada, pode ser na próxima semana obg",financeiro,baixa
+CH-00059,"prezados, preciso criar uma lista de distribuição para o setor enegnharia, e tb meu computador morreu obrigado",email,baixa
+CH-00060,"bom dia, preciso criar uma lista de distribuição para o setor logística, pode ser na próxima semana obrigada!",email,baixa
+CH-00061,"PREZADOS, ERRO AO ATUALIZAR O AUTOCAD, QUANDO PUDER OBG...",software,baixa
+CH-00062,"prezados, preciso criar uma lista de distribuição para o setor RH, quando puder obg",email,baixa
+CH-00063,"BOA TARDE! O ADIANTAMENTO DE VIAGEM N FOI APROVADO, ESTÁ IMPEDINDO MEU TRABALHO OBG",financeiro,baixa
+CH-00064,"bom dia pessoal videoconferencia travando por causa da internet, sistema fora do ar paa toda a empresa att",rede,critica
+CH-00065,"Oi, minha caixa de entrada esta cheia e nao consigo enviar mensagens, fehcamento do mes trava sem isso",email,critica
+CH-00066,"ola equipe de TI, aparece acesso negado quando tento abrir o SAP, a producao esta parada",acesso,critica
+CH-00067,"Bom dia pessoal recebi um email suspeto pedindo meus dados, e phishing? aguardo retorno",email,critica
+CH-00068,"Oi, nao pega a rede corporativa no notebook, consigo contornar por enquanto obrigado!!",rede,media
+CH-00069,"olá euqipe de TI, a imprsesora do RH não imprime, mas valor errado no sistema obg",impressora,alta
+CH-00070,"boa tarde! o wifi cai toda hora em casa, e tambem o programa n abre obrigada! ?",rede,critica
+CH-00071,"o excel fecha sozinho ao arbir planilhas grandes, antes disso não chega nada pra mim, acontece algumas vezes por dia valeu",software,media
+CH-00072,"Oi, preciso instalar o driver da impressora nova, urgente att",impressora,alta
+CH-00073,"Boa tarde! precciso redefinir a senhha do computador, urgente aguardo retorno!!",acesso,alta
+CH-00074,"bom dia pessoal aparece acesso negado quando tento abrir o CRM, estamos perdendo vendas desde já agradeço",acesso,critica
+CH-00075,"prezaods, o sistema deu errro, e tambem nao sai a impressao, se possivel ainda esta semana aguardo retorno",software,media
+CH-00076,"Oi, o excel fecha soiznho ao abrir planilhas grandes, não é urgente att",software,baixa
+CH-00077,"a assinautra de email sumiu, esta atrapalhando o trabalho obrigada!",email,media
+CH-00078,"Bom dia pessoal a tela do notebook quebrou, prazo vence hoje obrigado",hardware,alta
+CH-00079,"problema com pagamento, acontece algumas vezes por dia obrigado",financeiro,media
+CH-00080,"a impressora esta imprimindo tudo borrado, quando puder",impressora,baixa
+CH-00081,"oi, erro ao atualizar o SolidWorks valeu",hardware,media
+CH-00082,"prezados, a conciliação bancária n bate com o extrato, quando puder obg",financeiro,baixa
+CH-00083,"Olá equipe de ti, meu login n funciona desde a troca de senha, se possível ainda esta semnaa.",acesso,media
+CH-00084,"Oi, a impressora do financeiro nao imprime, esta atrapalhando o trabalho desde ja agradeco",impressora,media
+CH-00085,"Bom dia pessoal n sai a impressão, está atrapalhando o trabalho att",impressora,media
+CH-00086,"olá equipe de TI, o pagamento ao fornecedor está atrasado, se possível ainda esta semana",financeiro,media
+CH-00087,"oi, dúvida sobre o centro de custo para lançar a copmra, antes disso equipamento com defeito, está atrapalhando o trabalho",financeiro,media
+CH-00088,"o calendario do outlook nao mostra as reunioes, esta atrapalhando o trabalho",email,media
+CH-00089,"prezados, meu reembolso de despesas ainda nao caiu att!!",financeiro,critica
+CH-00090,"BOM DIA, A FATURA DO CARTÃO CORPORATIVO ETSÁ COM LANÇAMENTOS QUE NÃO RECONHEÇO OBRIGADA!",financeiro,media
+CH-00091,"Olá equipe de ti, recebi um email suspeito pedindo meus dados, é phishing? desde já agradeço!!",email,media
+CH-00092,"papel atolado na impressora do galpao, consigo contornar por enquanto aguardo retorno",impressora,media
+CH-00093,"OLÁ EQUIPE DE TI, O MOUSE SEM FIO NÃO RESPONDE, MAS O PROGRAMA NÃO ABRE, CONSIGO CONTORNAR POR ENQUANTO AGUARDO RETORNO",hardware,media
+CH-00094,"Olá equipe de ti, o email volta com erro de entrega para clientes externso",email,alta
+CH-00095,"Boa tarde! o computador está superaquecendo e desligando sozinho, se possível ainda esta semaan obrigado",hardware,media
+CH-00096,"Prezados, a fatura do cartao corporativo esta com lancamentos que nao reconheco valeeu",financeiro,baixa
+CH-00097,"Prezados, o teclado parou de funcionar, tenho uma reunião com cliente em uma hora obrigado.",hardware,alta
+CH-00098,"bom dia, a impressora imprime páginas com caracteers estranhos, consigo contornar por enquanto aguardo retorno",impressora,media
+CH-00099,boa tarde! sites estao demorando muito para carregar obrigada!,rede,media
+CH-00100,"bom da, o mouse sem fio não responde, está atrapalhando o trabalho obrigado.",hardware,media
+CH-00101,"prezados, nao consigo entrar no sistema financeiro, diz que a senha esta incorreta, e tambem a impressao nao funcina obg",acesso,alta
+CH-00102,"bom dia pessoal nao consigo anexar arquivos no email, mas o sistema deu erro, consigo contornar por enquanto valeu",email,media
+CH-00103,"bom dia, sites estão demorando muito para carregar, pode ser na próxma semana att",rede,baixa
+CH-00104,"olá equipe de TI, a vpn conecta mas não acessa os sistemas internos, acontece algumas vezes por dia ?",rede,media
+CH-00105,"Oi, o email volta com erro de entrega para clientes externos, urgente",email,alta
+CH-00106,"boa tarde! a impressora está imprimindo td borrado, quando puder att",impressora,baixa
+CH-00107,"boa tarde! emails estão indo para a pasta de spam, meu gestor está cobrando att",email,alta
+CH-00108,"o moouse sem fio não responde, consigo contornar por enquanto obrigaado",hardware,media
+CH-00109,"Não consigo anexar arquivos no email, mas não consigo entrr, é só uma dúvda aguardo retorno",email,baixa
+CH-00110,"A internet está muito lenta, quando puder valeu!!",rede,baixa
+CH-00111,Bom dia pessoal o mouse sem fio n responde obrigado,hardware,media
+CH-00112,"n chega nada pra mim, é só uma dúvida...",email,baixa
+CH-00113,"bom dia pessoal a dockstation n reconhece o carregador, urgente valeu",hardware,alta
+CH-00114,"NAO SAI A IMPRESSAO, ANTES DISSO MINHAS MENSAGENS SUMIRAM ?",impressora,baixa
+CH-00115,"olá equipe de TI, a assinatura de email sumiu, apennas uma sugestão de melhoria aguardo retorno",email,baixa
+CH-00116,"bom diia, minha senha expirou e não consigo redefinir, acontece algumas vezes por dia obg",acesso,media
+CH-00117,"OLÁ EQUIPE DE TI, PRECISO DE ACESSO À PASTA PROJETOS NA REDE, E TB NÃO SAI A IMPRESSÃO AGUARDO RETORNO",acesso,baixa
+CH-00118,"a webcam n funciona nas chamadas, antes disso sem acesso, esta impedino meu trabalho...",hardware,alta
+CH-00119,"preciso instalar o driver da impressora nova, esta atrapalhando o trabalho obrigado",impressora,media
+CH-00120,"Boa tarde! minha senha expirou e não consigo redefinir, e também valor errado no sistema, se possíel ainda esta semana valeu",acesso,media
+CH-00121,"minha caixa de entrada está cheia e não consigo enviar mensagens, pode ser na próxima semana obrigada!",email,media
+CH-00122,"Prezados, o relatório de despesas foi recusado sem motivo, apenas uma sugestão de melhoria obrigada!...",financeiro,baixa
+CH-00123,"PREZADOS, A REDE WIFI DE VISITANTES N ESTA FUNCIONANDO",rede,media
+CH-00124,"bom dia, não consigo adicionar a impressora de rede no meu computador, antes disos o sistema deu erro, está impedindo meu trabalho att",impressora,alta
+CH-00125,"Prezadoos, conta desativada, preciso reativar meu usuário, está atrapalhando o trabalho att",acesso,media
+CH-00126,"A macro da planilha parou de funcionar, está impedindo meu trabalho att!!",software,baixa
+CH-00127,"o monitor está piscando e com listras, sem pressa aguardo retorno",hardware,baixa
+CH-00128,"Boa tarde! minha caixa de entraad esta cheia e n consigo enviar mensagens, esta impedindo meu trabalho valeu!!",email,alta
+CH-00129,"Oi, meu usuario foi bloqueado depois de varias tentativas de login, alem disso equipamento com defeito aguardo retorno.",acesso,critica
+CH-00130,"Prezados, o pono de rede da sla de reunião está sem sinal obrigada!...",rede,alta
+CH-00131,"oi, a rede wifi de visitantes nao esta funcionando, antes dsiso o programa nao abre.",rede,baixa
+CH-00132,"Bom dia pessoal a impressora imprime páginas com caracteres estranhos, se possível ainda esta semana desde já agradeço",impressora,media
+CH-00133,"bom dia, a impressora imprime páginas com caracteres estranhos, clientes não conseguem ser ateendidos.",impressora,alta
+CH-00134,"prezados, não sincroniza o email no celular, meu gestor está cobrano",email,alta
+CH-00135,"Bom dia pessoal nao consigo entrar no sistema de estoque, diz que a senha esta incorreta, clientes nao conseguem ser atendidos att",acesso,critica
+CH-00136,"Prezados, travado na tela de login, sistema fora do ar para toda a empresa aguardo retorno",acesso,media
+CH-00137,"A conciliacao bancaria nao bate com o extrato, quando puder att!!",financeiro,baixa
+CH-00138,"bom dia, erro ao lançar a nota fiscal no sistema financeiro, está atrapalhando o trabalho att",financeiro,media
+CH-00139,"oi, erro ao atualizar o Adobe Reader, está atrapalhando o trabalho obg",software,media
+CH-00140,Boa tarde! o computador está superaquecendo e desligando sozinho att ?,hardware,baixa
+CH-00141,"bom dia, o scanner da multifuncional n envvia para o emial obrigada!!!",impressora,alta
+CH-00142,A assinatura de email sumiiu obrigado,email,media
+CH-00143,"Boa tarde! nao chega nada pra mim, acontece alguas vezes por dia att",email,media
+CH-00144,"Bom dia, preciso instalar o driver da impressora nova, tenho uma reuniao com cliente em uma hra origada! ?",impressora,alta
+CH-00145,boa tarde! o teams não abre depos da atualização obg...,software,alta
+CH-00146,"bom dia pessoal preciso de acesso a pasta compras na rede, e tambem meu computador morreu valeu",acesso,alta
+CH-00147,"bom dia pessoal preciso cancelar uma nota fiscal emitida errada, está atrapalhando o trabalho",impressora,media
+CH-00148,"Boa tarde! a conciliacao bancaria nao bate com o extrato, pode ser na proxima semana obrigada!.",financeiro,baixa
+CH-00149,"bom dia pessoal meu reembolso de despesas ainda não caiu, etsá atrapalhando o trabalho obrigado...",financeiro,media
+CH-00150,"Preciso cancelar uma nota fiscal emitida errada, esta impedindo meu trabalho att",financeiro,alta
+CH-00151,"bom dia, a macro da planilha parou de funcionar desde ja agradeco",software,media
+CH-00152,"Meu notebook não liga, não é urgente obrgado",hardware,baixa
+CH-00153,O scanner da multifuncional não envia para o email obrigada!...,impressora,media
+CH-00154,"ola equipe de TI, preciso de uma versao mais nova do antivirus, esta atrapalhando o trabalho desde ja agradeco",software,media
+CH-00155,"aparece acesso negado quando tento abrir o sistema de pedidos, prazo vence hoje aguardo retorno",acesso,alta
+CH-00156,"oi, meu usuario foi bloqueado depois de varias tentativas de login",acesso,alta
+CH-00157,"O cabo de rede da minha mesa nao fnciona, antes diso travado na tela de login, meu gestor esta cobrando obbrigado!!",rede,alta
+CH-00158,"o CRM mostra erro de conexao com o banco de dados, prazo vence hj att",software,alta
+CH-00159,"NDAA CARREGA, SE POSSIVEL AINDA ESTA SEMANA VALEU!!",rede,media
+CH-00160,"bom dia pessoal o pnto de rede da sala de reuniao esta sem sinnal, nao consigo trabalhar att",rede,alta
+CH-00161,"prezados, solicito liberação de acesso ao CRM para o novo colaborador, não consigo trabaalhar desde já aggradeço",acesso,alta
+CH-00162,"Olá equipe de ti, não sincroniza o emaiil no celular obrigado",email,media
+CH-00163,"oi, recebi um email suspeito pedindo meus dados, é phishing?, acontece algumas vezes por dia att",email,media
+CH-00164,"bom dia pessoal a tela do notebook quebrou, apenas uma sugestao de melhoria dedse ja agradeco",hardware,baixa
+CH-00165,"A impressora do comercial nao imprime, sem pressa valeu",impressora,baixa
+CH-00166,"bom dia, preciso instalar o Power BI no meu computador, meu gestor está cobrando aguardo retorno",software,alta
+CH-00167,"Bom dia pessoal meu reembolso de despesas ainda não caiu, não é urgente valeu...",financeiro,baixa
+CH-00168,"Olá equipe de ti, a conciliação bancária não bate com o extrato, acontece algumas vezes por dia aguardo retorno",financeiro,media
+CH-00169,"bom dia, o excel fecha sozinho ao abrir planilhas grandes, fechamento do mes trava sem isso att",software,critica
+CH-00170,"bom dia pessoal o relatório de despesas foi recusado sem motivo, se possível ainda esat seana obrigado",financeiro,media
+CH-00171,bom dia pessoal documentos ficam prados na fila de impressao obg,impressora,media
+CH-00172,"boa tarde! o pagamento ao fornecedor está atrasado, apenas uma sugestão de melhoria...",financeiro,baixa
+CH-00173,"minhas mensagens sumiram, e so uma duvida vaelu",email,baixa
+CH-00174,"preciso instalar o driver da impressora nova, se possível ainda esta semana",impressora,media
+CH-00175,"documentos ficam parados na fila de impressão, meu gestor está cobrando valeu",impressora,alta
+CH-00176,"O crm está muito lento para salvar pedidos, está atrapalhando o trabalho aguardo retorno.",software,media
+CH-00177,"aparece acesso negado quando tento abrir o SAP, pode ser na proxima semana...",acesso,baixa
+CH-00178,"bom dai, a impressora impriime páginas com caracteres estranhos, mas o sistema deu erro, consigo contornar por enquanto",impressora,media
+CH-00179,"oi, não pega a rede corporativa no notebook, urgente desde já agradeeço",rede,alta
+CH-00180,"Oi, equipamento com defeito, e também sem acesso, não é urgente att",hardware,baixa
+CH-00181,"bom dia, a multifuncional não digitaliza em pdf...",impressora,baixa
+CH-00182,"nao consigo anexar arquivos no email, esta atrapalhando o trabalho",email,media
+CH-00183,"A impressora imprime páginas com caracteres estranhos, está atrapalhando o trabalho obg",impressora,media
+CH-00184,"boa tarde! o ponto de rede da sala de reuniao esta sem sinal, urgente obrigada!",rede,alta
+CH-00185,"bom dia, o mouse sem fio n responde, urgente att",hardware,alta
+CH-00186,"n pega a rede corporativa no notebook, alem disso n sai a impressao, urgente",rede,alta
+CH-00187,"recebi um email suspeito pedindo meus dados, é phishing?, está atrapalhando o trablaho",email,media
+CH-00188,"o sistema de estoque está muito lneto para salvar pedidos, está impedindo meu trabalho att",software,alta
+CH-00189,"bom dia pessoal conta desativada, preciso reativar meu usuário, pode ser na próxima semana att",acesso,baixa
+CH-00190,"Prezados, perda de pacotes e quedas na conexão desde hoje cedo, estamos perdendo vendas obrigado",rede,critica
+CH-00191,"oi, o email vota com erro de entrega para clientes externos, esta atrapalhando o trabalho desde ja agradeco...",email,media
+CH-00192,"oi, preciso redefinri a senha do computador, apenas uma sugestao de melhoria obrigado",acesso,baixa
+CH-00193,"bom di, a fatura do cartão corporativo está com lançamentos que n reconheço, prazo vence hoje obrigado ?",financeiro,alta
+CH-00194,"boa tarde! preciso criar uma lista de distribuicao para o setor engenharia, consigo contornar por enquanto obrigada!...",email,media
+CH-00195,"prezados, preciso instalar o driver da impressora nova obg.",impressora,media
+CH-00196,"Olá equipe de ti, a assinatura de email sumiu, sem pressa att",email,baixa
+CH-00197,"oi, o adiantamento de viagem não foi aprovado, acontece algumas vezes por dia desde já agradeço ?",financeiro,media
+CH-00198,"OLÁ EQUIPE DE TI, N CONSIGO CONECTAR NA VPN DE CASA, E TAMBÉM N SAI A IMPRESSÃOO, A PRODUÃO ESTÁ PARADA AGUARDO RETORNO",rede,critica
+CH-00199,"não sai a impressão, consigo cotnornar por enquanto obrigada!",impressora,media
+CH-00200,"Bom dia, equipamento com defeito, urgente obrigado",hardware,alta
+CH-00201,"Perda de pacotes e quedas na conexão desde a última atualização, consigo contornar por enquanto obg",rede,media
+CH-00202,"olá equipe de TI, preciso de segunda via da nota fiscal, além disso equipamento com defeito, fechamento do mês trava sem isso aguardo retorno",financeiro,media
+CH-00203,"BOM DIA, N PEGA A REDE CORPORATIVA NO NOTEBOOK, ALEM DISSO MEU PC MORREU, TENHO UMA REUNIAO COM CLIENTE EM UMA HORA DESDE JA AGRADECO",rede,alta
+CH-00204,"prezados, erro ao atualizar o Adobe Reader, quando puder obg",software,baixa
+CH-00205,o mouse sem fio não responde aguardo retorno,hardware,media
+CH-00206,"Bom dia, o email volta com erro de entrega para clientes externos, sem pressa aguardo retorno",email,baixa
+CH-00207,boa tarde! tela azul ao abrir o antivírus att,software,alta
+CH-00208,"OLÁ EQUIPE DE TI, DÚVIDA SOBRE O CENTRO DE CUSTO PARA LANÇAR A COMPRA, PODE SER NA PRÓXIMA SEMMANA",financeiro,baixa
+CH-00209,"olá equipe de TI, não consigo entrar aguardo retorno",acesso,critica
+CH-00210,"ola equipe de TI, o calendario do outlook nao mostra as reunioes, acontece algumas vezes por dia",email,media
+CH-00211,"boa tarde! esqueci minha senha do ssitema de estoque, mas n chega nada pra mim, se possível ainda esta semana obrigada!",acesso,media
+CH-00212,"Documentos ficam parados na fila de impressão, sem perssa ?",impressora,critica
+CH-00213,"OLÁ EQUIPE DE TI, A MACRO DA PLANILHA PAROU DE FUNCIONAR, ALÉM DISSO NADA CARREGA, ACONTECE ALGUMAS VEZES POR DIA VALEU!!",software,media
+CH-00214,"bom dia pessoal nao sai a impressao, esta atrapalhando o trabalho auardo retorno",impressora,media
+CH-00215,"bom dia pessoal documentos ficam parados na fila de impressao, se possivel ainda esta semana",impressora,media
+CH-00216,"Ola equipe de ti, o pc esta superaquecendo e desligando sozinho, se possivel ainda esta semana att",hardware,media
+CH-00217,"Bom dia, o cabo de rede da minha mesa nao funciona, esta atrapalhadno o trabalho valeu",rede,media
+CH-00218,"Olá equippe de ti, a dockstation n reconhece o carregador, acontece algumas vezes por dia obrigado...",hardware,alta
+CH-00219,"bom dia, o boleto do fornecedor veio com valor errado valeu.",financeiro,media
+CH-00220,"prezados, esqueci minha senha do portal do RH, consigo contornnar por enquanto obrigado",acesso,media
+CH-00221,preciso de segunda via da nota fiscal aguardo retorno,financeiro,media
+CH-00222,"BOA TARDE! A BATERIA DO NOTEBOK NAO CARREGA, CONSIGO CONTORNAR POR ENQUANTO",acesso,media
+CH-00223,"Boa tarde! videoconferência travando por causa da internet, tenho uma reunião com cliente em uma hora obrigada!",financeiro,alta
+CH-00224,boa tarde! preciso cancelar uma nota fiscal emitida errada obrigado,financeiro,critica
+CH-00225,"Boa tarde! conta desativada, preciso reativar meu usuário, mas a impressão não funciona desde já agradeço",acesso,alta
+CH-00226,"oi, nao pega a rede corporativa no notebook, consigo contornar por enquanto aguardo retorno.",rede,media
+CH-00227,A webcam não funciona nas chamadas obg,hardware,baixa
+CH-00228,"Olá equipe de ti, o relatório de despesas foi recusado sem motivo, acontece algumas vezes por dia obg...",financeiro,media
+CH-00229,"Bom dia, a impressora está imprimindo tudo borrado, consigo contornar por enquatno valeu",impressora,media
+CH-00230,"Bom dia, esqueci minha senha do sap, fechamento do mes trrava sem isso obg",acesso,critica
+CH-00231,"Bom di, papel atolado na impressora do recepcao, esat atrapalhando o trabalho att",impressora,media
+CH-00232,"boa tarde! está tudo sem conexão, meu gestor está cobrando obrigado",rede,alta
+CH-00233,"bom dia, o outlook não está recebendo emalis desde hoje cedo, cosigo contornar por enquanto att",email,media
+CH-00234,"O computador faz um barulho estranho e está muito lento, mas está tudo sem cnoexão, apenas uma sugestão de melhria obg...",hardware,baixa
+CH-00235,"impressao saindo em branco, e tambem o sistema deu erro, pode ser na proxima semana obrigada!",impressora,baixa
+CH-00236,Emails estão indo para a pasta de spam obg!!,email,alta
+CH-00237,"boa tarde! documentos ficam parados na fila de impressão, urgente obrigada! ?",impressora,alta
+CH-00238,"boa tarde! a vpn conecta mas nao acessa os sistemas internos, sem pressa att ?",rede,baixa
+CH-00239,"Bom dia pessoal n consigo entrar no portal do rh, diz q a senha está incorreta origada!.",acesso,critica
+CH-00240,"Oi, impressão saindo em branco, n consigo trabalhar",impressora,alta
+CH-00241,"emails estao indo para a pasta de spam, apenas uma sugestao de melhoria desde ja agradeco!!",email,baixa
+CH-00242,"Prezados, não consigo entrar, está atrapalhando o trabalho obrigado!!",acesso,media
+CH-00243,"boa tarde! a conciliacao bancaria nao bate com o extrato, a producao esta paraad aguardo retorno ?",financeiro,baixa
+CH-00244,BOA TRADE! O MONITOR ESTA PISCANDO E COM LISTRAS ATT,hardware,baixa
+CH-00245,"bom dia, o calendario do outlook n mostra as reunioes, sem pressa obrigado",email,baixa
+CH-00246,"Preciso de um segundo monitor para a minha estação, consigo contornar por enquanto obrigado",hardware,media
+CH-00247,"Boa tarde! minha caixa de entrada está cheia e não consigo enviar mensagens, não é urgente obrigado",email,baixa
+CH-00248,"A BATRIA DO NOTEBOOK NÃO CARREGA, ESTÁ ATRAPALHANDO O TRABALHO OBRIGADO",hardware,media
+CH-00249,"oi, não consigo entrar no SAAP, diz que a senha está incorreta obrigada!",acesso,alta
+CH-00250,"bom dia, papel atolado na impressora do laboratório, tenho uma reunião com cliente em uma hora valeu",impressora,alta
+CH-00251,"prezados, preciso instalar o driver da impressora nova desde já agradeço",impressora,baixa
+CH-00252,"nao sincroniza o email no celular, tenho uma reuniao com cliente em uma hora obrigada!",email,alta
+CH-00253,"bom dia pessoal a assinatura de email sumiu, sem pressa obrigada!",email,baixa
+CH-00254,"oi, não sincroniza o email no celular, acontece algumas vezes por dia att",email,media
+CH-00255,boa tarde! meu usuário foi bloqueado depois de várias tentativas de login desde já agradeço,acesso,media
+CH-00256,"prezados, documentos ficam paraos na fila de impressão",impressora,media
+CH-00257,Esqueci minha senha do sistema financiero obg,acesso,media
+CH-00258,"bom dia, perdi o acesso ao SAP depois que mudei de setor, consigo contornar por enquanto vleu",acesso,media
+CH-00259,"prezados, o adiantamento de viagem nao foi aprovado, sem pressa aguardo retorno",financeiro,baixa
+CH-00260,"bom dia, o programa não abre, está atrapalhando o trabalho desde já agradeço",software,media
+CH-00261,"prezados, a conciliação bancária não bate com o extrato, consigo contornar por enquanto obg ?",financeiro,media
+CH-00262,"prezados, o wifi cai toda hora em casa, prceiso resolver hoje att",rede,alta
+CH-00263,O teclado parou de funcionar obrigada!,hardware,baixa
+CH-00264,"Boa tarrde! minha senha expirou e nao consigo redefinir, esta atrapalhando o trabalho valeu",acesso,media
+CH-00265,"ola equipe de TI, meu notebook nao liga, tenho uma reuiao com cliente em uma hora obg",hardware,media
+CH-00266,"Bom dia, o relatório de despesas foi recusaod sem motivo, meu gestor está cobrando desde já agradeço",financeiro,alta
+CH-00267,"a impressora aparece offline, acontece algumas vezes por dia aguardo retorno.",impressora,media
+CH-00268,"papel atolado na impressora do recepcao, e so uma duvida",impressora,baixa
+CH-00269,N sincroniza o email no celular obrigado ?,email,alta
+CH-00270,"Prezados, o pc faz um barulho estranho e está muito lento, prazo vence hj att",hardware,alta
+CH-00271,"Ola equipe de ti, tela azul ao abrir o adobe reader obrigado",software,media
+CH-00272,"meu login não funciona desde a troca de senha, consigo contornar por enquanto att",acesso,media
+CH-00273,"olá equipe de TI, o computador faz um barulho estranho e está muito lento, é só uma dúvida att",hardware,baixa
+CH-00274,"Olá equiep de ti, a webcam não funciona nas chamadas, preciso resolver hj obriggado",hardware,alta
+CH-00275,"prezados, a bateria do notebook não carrega, quando puder",hardware,baixa
+CH-00276,"O computador está superaquecendo e desligando sozinho, urgente aguardo retorno ?",hardware,alta
+CH-00277,"prezados, precio de segunda via da nota fiscal, tenho uma reuniao com cliente em uma hora valeu",financeiro,alta
+CH-00278,"OLÁ EQUIPE DE TI, O WIFI CAI TODA HORA NA FILIAL DESDE JÁ AGRADEÇO!!",rede,baixa
+CH-00279,"olá equipe de TI, o teams não abre depois da atualização, se possível ainda esta semana obg",software,media
+CH-00280,"erro ao atuaalizar o AutoCAD, tenho uma reunião com cliente em uma hora",software,alta
+CH-00281,"Prezados, a conciliacao bancaria nao bate com o extrato, se possivel ainda esta semana att",financeiro,media
+CH-00282,"Oi, conta desativada, preciso reativar meu usuário, urgente",acesso,alta
+CH-00283,"prezados, solicito estorno de uma cobrança duplicada, e também o sistema deu erro, está impedindo meu trabalho",financeiro,alta
+CH-00284,"prezados, o cabo de rede da minha mesa não funcona, sem pressa valeu",rede,baixa
+CH-00285,"Mss enviadas ficam presas na caixa de saida, acontece algumas vezes por dia att",email,media
+CH-00286,"A impressão não funciona, mas está tudo sem conexão valeu",impressora,media
+CH-00287,"Oi, conta desativada, preciso reativar meu usuário, acontece algumas vezes por dia obrigado",acesso,media
+CH-00288,"prezados, preciso de uma vesrao mais nova do SolidWorks, pode ser na proxima semana att",hardware,baixa
+CH-00289,"boa tarde! erro ao atualizar o Python, consigo contornar por enquanto obrigado.",software,media
+CH-00290,"Bom dia, acabou o toner da impressora, sem pressa desde já agradeço",impressora,baixa
+CH-00291,"Bom dia pessoal não pega a rede corporativa no notebook, se possvel ainda esta semaana att",rede,media
+CH-00292,"prezados, o email volta com erro de entrega para clientes externos, é só uma dúvida",email,baixa
+CH-00293,"o ponto de rede da sala de reunião está sem sinal, está impedindo meu trabalho valeu.",rede,alta
+CH-00294,"bom dia pessoal n consigo anexar arquivos no email, acontece algumas vezes por dia desde ja agradeco",email,media
+CH-00295,"oi, a impressora aparece offline, além disso não chega nada pra mim, apenas uma sugestão de melhoria valeu",impressora,baixa
+CH-00296,"prezados, a webcam não funciona nas chamadas, consigo contornar por enquanto",hardware,media
+CH-00297,"boa tarde! equipamento com defeiito, meu gestor está cobrando obg",hardware,baixa
+CH-00298,"BOM DIA PESSOAL PRECISO DE UMA VERSAO MAIS NOVA DO OFFICE, ALEM DISSO ESTA TUDO SEM CONEXAO, ESTA IMPEDINDO MEU TRABALHO",software,alta
+CH-00299,"Bom dia, a webcma nao fnciona nas chamadas valeu ?",hardware,baixa
+CH-00300,"Olá equipe de ti, está tudo sem conexão, se possível ainda esta semana desde já agradeço",rede,media
